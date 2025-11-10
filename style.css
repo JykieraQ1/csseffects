@@ -1,0 +1,78 @@
+/* styles.css */
+
+/* 
+Effects Description:
+1. Image: Floating animation with hover scale and rotation
+2. Button: Color change, scale up, and shadow on hover
+3. Link: Changes color to #FFA500 on hover
+*/
+
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 50px;
+}
+
+/* Page title */
+h1 {
+    color: #333;
+    margin-bottom: 40px;
+}
+
+/* Image animation */
+.animated-image {
+    width: 300px;
+    border-radius: 10px;
+    animation: float 3s ease-in-out infinite;
+    transition: transform 0.3s ease;
+}
+
+/* Image hover effect */
+.animated-image:hover {
+    transform: scale(1.1) rotate(3deg);
+}
+
+/* Float animation keyframes */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
+
+/* Button animation */
+.animated-button {
+    padding: 15px 30px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+/* Button hover effect */
+.animated-button:hover {
+    background-color: #45a049;
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Link hover effect */
+.animated-link {
+    display: inline-block;
+    margin-top: 30px;
+    font-size: 18px;
+    text-decoration: none;
+    color: #1E90FF;
+    transition: color 0.3s ease;
+}
+
+/* Change link color to #FFA500 on hover */
+.animated-link:hover {
+    color: #FFA500;
+}
